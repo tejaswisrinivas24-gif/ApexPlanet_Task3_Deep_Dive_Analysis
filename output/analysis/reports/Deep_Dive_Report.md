@@ -247,7 +247,7 @@ communicate.
 
 The live dashboard link will be added after deployment.
 
-**Live Dashboard:** To be added
+**Live Dashboard:** https://apexplanettask3deepdiveanalysisgit-3dh98zecwbq7zbf2abzrrc.streamlit.app/
 
 ---
 
@@ -256,4 +256,4 @@ The live dashboard link will be added after deployment.
 The complete source code, analysis files, dataset documentation, and
 dashboard files will be maintained in the GitHub repository.
 
-**GitHub Repository:** To be added
+**GitHub Repository:** https://github.com/tejaswisrinivas24-gif/ApexPlanet_Task3_Deep_Dive_Analysis.git

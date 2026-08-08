@@ -2,7 +2,7 @@
 
 ##  Project Overview
 
-This project is completed as part of **ApexPlanet Software Pvt. Ltd. Internship – Task 3**.
+This project is completed as part of the **ApexPlanet Software Pvt. Ltd. Internship – Task 3**.
 
 The objective of this task is to perform a deep-dive analysis of sales and customer data, define important business KPIs, perform customer segmentation, and build an interactive dashboard for business decision-making.
 
@@ -20,7 +20,7 @@ The main objectives of this project are:
 - Identify important sales and customer patterns.
 - Build an interactive dashboard.
 - Provide business insights and recommendations.
-- Make the dashboard available through a live deployment.
+- Deploy the dashboard as a live web application.
 
 ---
 
@@ -50,8 +50,6 @@ The dataset contains sales transaction and customer information.
 ---
 
 #  Core KPIs
-
-The following KPIs were defined for the analysis.
 
 ## 1. Total Sales
 
@@ -97,7 +95,7 @@ Measures the number of unique customers contributing to the business.
 
 **Business Purpose:**
 
-Measures the average amount generated per order.
+Measures the average revenue generated per order.
 
 ---
 
@@ -137,7 +135,7 @@ This segmentation helps understand differences in customer contribution and purc
 
 #  Business Questions
 
-The analysis focuses on questions such as:
+The analysis focuses on the following business questions:
 
 1. Which customer segment contributes the most sales?
 2. How many customers belong to each segment?
@@ -153,7 +151,7 @@ The analysis focuses on questions such as:
 
 An interactive dashboard was developed using **Streamlit**.
 
-The dashboard provides:
+### Dashboard Features
 
 - Total Sales KPI
 - Total Orders KPI
@@ -174,7 +172,18 @@ The dashboard provides:
 - Filtered Dataset Preview
 - Download Filtered Data
 
-Users can interact with the filters to explore different parts of the dataset.
+The dashboard allows users to interactively explore the dataset using different filters.
+
+---
+
+#  Live Dashboard
+
+The Task 3 dashboard has been deployed using **Streamlit Community Cloud**.
+
+**Live Dashboard:**
+https://apexplanettask3deepdiveanalysisgit-3dh98zecwbq7zbf2abzrrc.streamlit.app/
+
+The live dashboard allows users to interact with the KPIs, filters, charts, customer segmentation, and business insights.
 
 ---
 
